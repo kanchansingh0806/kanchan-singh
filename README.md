@@ -379,7 +379,7 @@ User may not get proper data on search
 
 ## **Priority: Low**
 
-## **Charter 10:**API Testing Consideration:
+## **Charter 10:**API Testing Consideration:for Monefy App
 
 ## **##Objective:**
 To identify potential backend/API Level risks that could impact applications functionality.
@@ -403,6 +403,47 @@ security risks if inputs are not sanitized
 Data corruption due to invalid requests
 
 ## **Priority: High**
+
+**Charter 11:## API Automation Test for PET domain
+
+##Tools used to write and run test
+
+- Java : I have used Java as it is widely used and integrates well with testing frameworks and I am very comfortable in it. 
+- Rest Assured : I used for API testing as it supports  REST APIs  
+- TestNG: to manage dependencies between test casesand execution flow 
+- Maven : for easy project support and dependency management 
+
+
+##Steps to setup
+1. Clone the repository
+2. Open project in IntelliJ or any IDE
+3. Make sure to have Maven dependencies installed
+
+##How to Run Tests
+
+Run the test suite using:
+1.Select  PetTest.java file and Run
+or 
+2.mvn test command
+
+##Approach
+I have designed this framework  to validate CRUD operations for the Pet endpoint from Swagger Petstore API.
+
+Test flow includes:
+1.Create a pet
+2.Retrieve the pet
+3.Update pet details
+4.Delete the pet
+
+In this I have used TestNG  annotations for test execution and dependency management to ensure proper sequence of operations.
+
+I have added assertion to validate status code and response data
+
+##Test Execution Result are as follows
+- Total Tests: 4  
+- Passed: 4  
+- Failed: 0  
+
 
 
 
