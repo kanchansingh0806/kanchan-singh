@@ -1,4 +1,5 @@
 **Exploratory Testing Report-Monefy APP**
+
 ##Overview
 An exploratory testing session was conducted on Monefy Mobile Application to evaluate its functionality, usability and data handling.
 Testing focused on key workflows such as adding, modifying, deleting expenses , Adding Income and verifying balance updates.
@@ -10,7 +11,9 @@ This Session also covers features such as transfer functionality, reporting view
 ## Charter 1:Add Income Functionality
 **##Objective**
 To verify if a user can successfully add income and verify if it amount gets updated in the appropriate transaction place.
+
 **##Scope / Focus Areas**
+
 1.Adding income with valid input
 2.Adding income with invalid input(e.g. expression, negative values)
 3.Adding income with maximum value.
@@ -19,6 +22,7 @@ To verify if a user can successfully add income and verify if it amount gets upd
 6.Input field behaviour
 
 **##Test activities Performed**
+
 1.Added Income with valid amount(e.g:1000 Euro)
 2.Selected different income categories(Salary, Deposit, Savings)
 3.Entered invalid input(e.g:100-10)
@@ -26,6 +30,7 @@ To verify if a user can successfully add income and verify if it amount gets upd
 5.Observed balance change after adding income
 
 **##Findings**
+
 1.Income added successfully with valid input: Balance increased correctly after adding income 
 #Severity: High
 
@@ -44,11 +49,13 @@ Impact: user may enter some invalid expression it has to show the expression if 
 Severity: Medium
 
 **##Observations**
+
 1.Core functionality works correctly for valid inputs
 2.Input validation is weak and inconsistent
 3.Lack of restriction may lead to incorrect financial records.
 
-**##Risks Identified:**
+**##Risks:**
+
 Incorrect data affecting balance
 Misleading financial tracking
 Reduces user trust in application 
@@ -60,8 +67,10 @@ Leads to incorrect balance calculation.
 **##Priority :High**
 
 **Charter 2: Add , Modify and delete Expenses**
+ 
  **##Objective:**
 To verify that users can add, edit and delete expenses correctly and all changes are accurately reflected in the balance and transaction list
+
 
 **##Scope /Focus Areas**
 1.Adding expense with valid and invalid inputs
@@ -71,6 +80,7 @@ To verify that users can add, edit and delete expenses correctly and all changes
 5.Transaction list updates
 
 **##Test activities Performed**
+
 1.Added expenses with valid and invalid amount(e.g. 50 euro or 107-3)
 2.Modifing existing expenses(change amount /category)
 3.Delete an existing expense
@@ -78,6 +88,7 @@ To verify that users can add, edit and delete expenses correctly and all changes
 5.Verify updates in transaction history
 
 **##Findings:**
+
 1.Expenses added successfully with valid input
 Transaction is recorded correctly
 balance is reduced accordingly
@@ -106,16 +117,19 @@ Actual: Icon is not understandable ,No track of modified and deleted records.
 Severity :High
 
 **##Observation:**
+
 Core functionality works correctly for standard use
 input validation is weak
 Edit/Delete actions could be more secured and user friendly
 
 **##Risk:**
+
 Accidental Deleting of transaction
 Tracking history
 Incorrect financial tracking due to invalid inputs
 
 **##Bug**
+
 1.Transactions can be deleted without confirmation.
 Causes accidental data loss.
 2.Duplicate transactions can be added without warning.
@@ -126,10 +140,12 @@ Leads to permanent data loss.
 **Priority :High**
 
 **Charter 3: Filter and Reporting**
+
 **##Objective :** 
 To verify that users can filter financial data correctly and that reports reflects accurate information
 
 **##Scope/Focus Areas**
+
 1.Day, week, month, year, All and Interval and choose date selection UI after selection
 2.Accuracy of displayed balance and transactions after each filter
 3.Visual representation
@@ -183,6 +199,7 @@ Leads to incorrect financial insights.
 **Priority :Medium**
 
 **Charter 4: Navigation \& Menu**
+
 **##Objective:**
 To evaluate usability and consistency of navigation within the application.
 
@@ -219,6 +236,7 @@ Reduces usability and increases confusion.
 **Priority: Medium**
 
 ## **Charter 5:Settings Option**
+
 ## **##Objective:**
 To evaluate the options presents under Settings
 
@@ -252,6 +270,7 @@ User confusion
 **Priority: Low**
 
 ## **Charter 6:Accounts and Transfer functionality Option**
+
 ## **##Objective:**
 To verify account handling and transfer operations.
 
@@ -282,6 +301,7 @@ Misunderstanding of account balances
 ## **Priority: Medium**
 
 ## **Charter 7: Categories Management**
+
 ## **##Objective:** 
 To Verify usability and clarity on transaction clarity
 
@@ -336,6 +356,7 @@ User may not fully understand the contents present
 ## **Priority: Low**
 
 ## **Charter 9:Search Functionality**
+
 ## **##Objective:**
 To Verify the effectiveness of searching transactions
 
@@ -359,6 +380,7 @@ User may not get proper data on search
 ## **Priority: Low**
 
 ## **Charter 10:**API Testing Consideration:
+
 ## **##Objective:**
 To identify potential backend/API Level risks that could impact applications functionality.
 
@@ -382,8 +404,6 @@ Data corruption due to invalid requests
 
 ## **Priority: High**
 
-
-&#x20; 
 
 
 
