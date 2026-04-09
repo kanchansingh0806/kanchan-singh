@@ -630,39 +630,6 @@ Data corruption due to invalid requests
 
 
 
-###### \##API Automation Implementation
-
-API automation was implemented using Rest Assured and TestNG to validate backend behavior
-
-The following scenarios were automated:
-
-1.Add Expense(Post request)
-
-2.Retrive transaction(Get request)
-
-3.Delete Transaction(Delete request)
-
-4.Invalid Input Handling
-
-
-
-All test cases were executed successfully with proper assertions on status codes and responses.
-
-Execution Results
-
-\* Total Tests :4
-
-\* Passed: 4
-
-\* Failed: 0
-
-API responses were validated and printed i console.
-
-As Monefy app does not expose public APIs, API automation was demonstrated using mock endpoints to simulate backend validation.
-
-
-
-
 
 
 
